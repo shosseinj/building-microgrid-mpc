@@ -1,5 +1,7 @@
 # Predictive control of cooling and storage in a building microgrid
 
+[Controller](dispatch.py) · [60-case sensitivity analysis](results/sensitivity.csv) · [Tests](test_dispatch.py)
+
 What happens when a controller buys electricity at the lowest price, but the building has a limit on grid imports? This Python study compares direct cooling with two versions of the same receding-horizon linear programme. It then perturbs the forecasts available to the controller.
 
 ![Hourly grid imports for three policies and the associated tariff](results/dispatch.svg)

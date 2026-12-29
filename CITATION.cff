@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "To cite this research software, use the repository URL and the revision you ran."
+title: "Predictive control of cooling and storage in a building microgrid"
+type: software
+authors:
+  - family-names: Jafari
+    given-names: Seyyed Hossein
+repository-code: "https://github.com/shosseinj/building-microgrid-mpc"
